@@ -2,9 +2,6 @@
 
 ## 1. Origen del proyecto
 
-Trabajo práctico 09 de la Unidad 9 del curso de Desarrollo Back-end con
-Node.js.
-
 El proyecto se realizó a partir de una copia funcional del TP08. Se
 conserva la entrega anterior y, en esta copia, se mantienen la creación
 y lectura de reservas y se incorporan el reemplazo completo, la
